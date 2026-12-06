@@ -1,0 +1,198 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Mese di preparazione — il libro della consacrazione | Rege O Maria</title>
+<meta name="description" content="Il libro del mese di preparazione dell&#x27;IVE: 150 pagine, trenta giorni, con indice completo e formula di consacrazione. Leggilo online o scaricalo.">
+<link rel="canonical" href="https://regeomaria.net/libro/">
+<link rel="alternate" hreflang="it" href="https://regeomaria.net/libro/">
+<link rel="alternate" hreflang="x-default" href="https://regeomaria.net/libro/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Mese di preparazione — il libro della consacrazione | Rege O Maria">
+<meta property="og:description" content="Il libro del mese di preparazione dell&#x27;IVE: 150 pagine, trenta giorni, con indice completo e formula di consacrazione. Leggilo online o scaricalo.">
+<meta property="og:image" content="https://regeomaria.net/assets/img/logo-app.png">
+<link rel="icon" href="../assets/img/logo-app.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Parisienne&family=Inter:wght@400;600;700;800&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/style.css">
+<script src="../assets/app.js" defer></script>
+
+<style>
+.libro-top{display:grid;grid-template-columns:290px 1fr;gap:52px;align-items:start;padding:56px 0 8px}
+.libro-cov{position:relative}
+.libro-cov img{width:100%;height:auto;display:block;border-radius:3px;
+  box-shadow:0 26px 48px -18px rgba(24,44,66,.5),0 3px 10px rgba(24,44,66,.2)}
+.libro-cov:after{content:"";position:absolute;inset:auto 6px -10px 6px;height:22px;border-radius:50%;
+  background:radial-gradient(ellipse at center,rgba(24,44,66,.28),transparent 70%);filter:blur(6px);z-index:-1}
+.libro-top h1{font-family:var(--serif);font-size:46px;line-height:1.05;margin:0 0 12px;color:var(--navy);letter-spacing:-.01em}
+.libro-top .sott{font-family:var(--serif);font-style:italic;font-size:19px;color:var(--ink-lt);margin:0 0 20px;line-height:1.5}
+.libro-meta{display:flex;flex-wrap:wrap;gap:8px 10px;margin:0 0 26px;padding:0;list-style:none}
+.libro-meta li{font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:#6b7683;
+  border:1px solid #dfd7c6;padding:6px 11px;border-radius:999px;background:#fffdf8}
+.libro-acts{display:flex;flex-wrap:wrap;gap:12px;margin-bottom:26px}
+.libro-acts .btn.ghost{color:var(--navy);border:1px solid #d8cdb6;background:#fffdf8}
+.libro-acts .btn.ghost:hover{background:#fff;border-color:var(--gold);color:var(--navy)}
+.libro-perche{max-width:640px;font-size:15.5px;line-height:1.65;color:var(--ink)}
+.libro-perche b{color:var(--navy)}
+.lettore{margin:8px 0 70px;scroll-margin-top:78px;border:1px solid #e3dbcb;border-radius:8px;overflow:hidden;background:#fff}
+.lettore .barra{display:flex;justify-content:space-between;align-items:center;gap:12px;
+  padding:10px 14px;background:#faf6ec;border-bottom:1px solid #e3dbcb;font-size:12.5px;color:#6b7683}
+.lettore iframe{width:100%;height:min(78vh,900px);border:0;display:block;background:#525659}
+.idx-gruppo{margin:0 0 38px}
+.idx-gruppo h3{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--gold-dk,#9a7b31);
+  margin:0 0 4px}
+.idx-gruppo p.nota{font-size:13.5px;color:var(--ink-lt);margin:0 0 14px}
+.idx{columns:2;column-gap:56px;margin:0;padding:0;list-style:none}
+.idx li{break-inside:avoid;margin:0 0 1px}
+.idx a{display:flex;align-items:baseline;gap:6px;padding:7px 0;text-decoration:none;color:var(--ink);
+  border-bottom:1px solid #eee6d8;font-size:14.5px;line-height:1.35}
+.idx a:hover{color:var(--navy)}
+.idx a .t{flex:1}
+.idx a .p{font-variant-numeric:tabular-nums;font-size:12.5px;color:#8a939c;padding-left:12px}
+.idx a:hover .p{color:var(--gold-dk,#9a7b31)}
+@media(max-width:860px){
+  .libro-top{grid-template-columns:1fr;gap:28px;padding-top:36px}
+  .libro-cov{max-width:230px}
+  .libro-top h1{font-size:34px}
+  .idx{columns:1}
+}
+</style>
+
+<script>
+document.addEventListener('DOMContentLoaded',function(){
+  var L=document.getElementById('lettore'), F=document.getElementById('pdf-libro');
+  if(!L||!F) return;
+  function apri(p){
+    L.hidden=false;
+    F.src='../assets/pdf/Mese-di-Preparazione.pdf#page='+p+'&view=Fit&toolbar=1';
+    document.getElementById('apri-scheda').href=F.src;
+    document.getElementById('pag-corr').textContent='pagina '+p;
+    L.scrollIntoView({behavior:'smooth',block:'start'});
+  }
+  document.querySelectorAll('[data-pagina]').forEach(function(a){
+    a.addEventListener('click',function(e){e.preventDefault();apri(a.dataset.pagina);});
+  });
+  var b=document.getElementById('leggi'); if(b) b.addEventListener('click',function(e){e.preventDefault();apri(1);});
+  var c=document.getElementById('chiudi-lettore');
+  if(c) c.addEventListener('click',function(e){e.preventDefault();L.hidden=true;F.src='about:blank';});
+});
+</script>
+
+</head>
+<body>
+<a class="skip" href="#main">Vai al contenuto</a>
+<header class="site"><div class="wrap hdr">
+  <a class="brand" href="../index.html">
+    <img src="../assets/img/logo-app.png" alt="Rege O Maria" width="34" height="34">
+    <span class="script">Rege O Maria</span>
+  </a>
+  <nav class="main" aria-label="Principale"><a href="../percorso/">Percorso</a><a href="../libro/" aria-current="page">Libro</a><a href="../preghiere/">Preghiere</a><a href="../materiali/">Materiali</a><a href="../app/">App</a><a href="../contatti/">Contatti</a></nav>
+  <div class="lang"><span class="on">IT</span><a href="../en/" title="English">EN</a><a href="../es/" title="Español">ES</a><a href="../fr/" title="Français">FR</a><a href="../pt/" title="Português">PT</a></div>
+</div></header>
+<main id="main">
+
+<div class="wrap">
+  <div class="libro-top">
+    <div class="libro-cov">
+      <img src="../assets/img/libro-copertina-001.jpg" alt="Copertina del Mese di preparazione" width="290" height="392">
+    </div>
+    <div>
+      <p class="eyebrow">Il libro</p>
+      <h1>Mese di preparazione</h1>
+      <p class="sott">Per consacrarsi a Maria Santissima in materna schiavitù d'amore,
+      secondo San Luigi Maria Grignion di Montfort.</p>
+      <ul class="libro-meta">
+        <li>150 pagine</li>
+        <li>Trenta giorni</li>
+        <li>Edizioni IVE</li>
+        <li>PDF · 14.0 MB</li>
+      </ul>
+      <div class="libro-acts">
+        <a class="btn" href="#lettore" id="leggi">Sfoglia qui</a>
+        <a class="btn ghost" href="../assets/pdf/Mese-di-Preparazione.pdf" download>Scarica il PDF</a>
+      </div>
+      <div class="libro-perche">
+        <p style="margin:0 0 12px">A cura dei sacerdoti e seminaristi della Casa di Formazione
+        «San Vitaliano Papa». È l'edizione che sta nelle risorse dell'app, e la sua particolarità
+        è l'<b>indice completo</b>: ogni giorno, ogni formula e ogni preghiera si raggiunge in un clic.</p>
+        <p style="margin:0">I trenta giorni seguono il <i>Trattato della vera devozione</i> passo per passo,
+        con i numeri citati a margine; in appendice la formula di consacrazione, l'esame di coscienza
+        dello schiavo d'amore e le litanie.</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="lettore" id="lettore" hidden>
+    <div class="barra">
+      <span>Lettera del libro · <span id="pag-corr">pagina 1</span></span>
+      <span style="display:flex;gap:14px">
+        <a id="apri-scheda" href="../assets/pdf/Mese-di-Preparazione.pdf" target="_blank" rel="noopener">Apri in una scheda</a>
+        <a href="#" id="chiudi-lettore">Chiudi</a>
+      </span>
+    </div>
+    <iframe id="pdf-libro" title="Mese di preparazione — PDF" src="about:blank" loading="lazy"></iframe>
+  </div>
+
+  <div style="padding:8px 0 70px">
+    <p class="eyebrow">Indice</p>
+    <h2 class="sec" style="margin-bottom:26px">43 voci, con la pagina</h2>
+    <div class="idx-gruppo">
+      <h3>Introduzione</h3>
+      <p class="nota">Presentazione, testimonianza di san Giovanni Paolo II, i motivi della devozione</p>
+      <ul class="idx"><li><a href="../assets/pdf/Mese-di-Preparazione.pdf#page=1" data-pagina="1"><span class="t">Copertina</span><span class="p">1</span></a></li><li><a href="../assets/pdf/Mese-di-Preparazione.pdf#page=2" data-pagina="2"><span class="t">Frontespizio</span><span class="p">2</span></a></li><li><a href="../assets/pdf/Mese-di-Preparazione.pdf#page=4" data-pagina="4"><span class="t">Citazione di San Luigi Maria Grignion di Montfort</span><span class="p">4</span></a></li><li><a href="../assets/pdf/Mese-di-Preparazione.pdf#page=6" data-pagina="6"><span class="t">Presentazione</span><span class="p">6</span></a></li><li><a href="../assets/pdf/Mese-di-Preparazione.pdf#page=14" data-pagina="14"><span class="t">Testimonianza di San Giovanni Paolo II</span><span class="p">14</span></a></li></ul>
+    </div><div class="idx-gruppo">
+      <h3>Il mese di preparazione</h3>
+      <p class="nota">Trenta giorni, uno per volta, con i testi del Trattato</p>
+      <ul class="idx"><li><a href="../assets/pdf/Mese-di-Preparazione.pdf#page=16" data-pagina="16"><span class="t">Primo giorno — Maria è un mistero</span><span class="p">16</span></a></li><li><a href="../assets/pdf/Mese-di-Preparazione.pdf#page=20" data-pagina="20"><span class="t">Secondo giorno — Maria nella storia della salvezza</span><span class="p">20</span></a></li><li><a href="../assets/pdf/Mese-di-Preparazione.pdf#page=24" data-pagina="24"><span class="t">Terzo giorno — Maria modello di ogni virtù</span><span class="p">24</span></a></li><li><a href="../assets/pdf/Mese-di-Preparazione.pdf#page=28" data-pagina="28"><span class="t">Quarto giorno — La grandezza di Maria</span><span class="p">28</span></a></li><li><a href="../assets/pdf/Mese-di-Preparazione.pdf#page=31" data-pagina="31"><span class="t">Quinto giorno — La devozione alla SS. Vergine</span><span class="p">31</span></a></li><li><a href="../assets/pdf/Mese-di-Preparazione.pdf#page=34" data-pagina="34"><span class="t">Sesto giorno — Come consacrarsi a Maria Santissima</span><span class="p">34</span></a></li><li><a href="../assets/pdf/Mese-di-Preparazione.pdf#page=37" data-pagina="37"><span class="t">Settimo giorno — Primo motivo: imitare l&#x27;esempio di Cristo</span><span class="p">37</span></a></li><li><a href="../assets/pdf/Mese-di-Preparazione.pdf#page=40" data-pagina="40"><span class="t">Ottavo giorno — Secondo motivo: umiltà</span><span class="p">40</span></a></li><li><a href="../assets/pdf/Mese-di-Preparazione.pdf#page=45" data-pagina="45"><span class="t">Nono giorno — Terzo motivo: assistenza materna di Maria</span><span class="p">45</span></a></li><li><a href="../assets/pdf/Mese-di-Preparazione.pdf#page=50" data-pagina="50"><span class="t">Decimo giorno — Quarto motivo: lode della gloria di Dio</span><span class="p">50</span></a></li><li><a href="../assets/pdf/Mese-di-Preparazione.pdf#page=53" data-pagina="53"><span class="t">Undicesimo giorno — Quinto motivo: unione con Cristo</span><span class="p">53</span></a></li><li><a href="../assets/pdf/Mese-di-Preparazione.pdf#page=57" data-pagina="57"><span class="t">Dodicesimo giorno — Sesto motivo: libertà dei figli di Dio</span><span class="p">57</span></a></li><li><a href="../assets/pdf/Mese-di-Preparazione.pdf#page=60" data-pagina="60"><span class="t">Tredicesimo giorno — Settimo motivo: grandi vantaggi al prossimo</span><span class="p">60</span></a></li><li><a href="../assets/pdf/Mese-di-Preparazione.pdf#page=63" data-pagina="63"><span class="t">Quattordicesimo giorno — Ottavo motivo: mezzo di perseveranza</span><span class="p">63</span></a></li><li><a href="../assets/pdf/Mese-di-Preparazione.pdf#page=66" data-pagina="66"><span class="t">Quindicesimo giorno — Rebecca e Giacobbe: i ripovati</span><span class="p">66</span></a></li><li><a href="../assets/pdf/Mese-di-Preparazione.pdf#page=70" data-pagina="70"><span class="t">Sedicesimo giorno — Rebecca e Giacobbe: i predestinati</span><span class="p">70</span></a></li><li><a href="../assets/pdf/Mese-di-Preparazione.pdf#page=74" data-pagina="74"><span class="t">Diciassettesimo giorno — Premure di Maria verso i suoi fedeli servi</span><span class="p">74</span></a></li><li><a href="../assets/pdf/Mese-di-Preparazione.pdf#page=77" data-pagina="77"><span class="t">Diciottesimo giorno — Li ama, li provvede, li guida, li difende</span><span class="p">77</span></a></li><li><a href="../assets/pdf/Mese-di-Preparazione.pdf#page=81" data-pagina="81"><span class="t">Diciannovesimo giorno — Intercede in loro favore</span><span class="p">81</span></a></li><li><a href="../assets/pdf/Mese-di-Preparazione.pdf#page=84" data-pagina="84"><span class="t">Ventesimo giorno — Effetti meravigliosi: conoscenza sapienziale</span><span class="p">84</span></a></li><li><a href="../assets/pdf/Mese-di-Preparazione.pdf#page=87" data-pagina="87"><span class="t">Ventunesimo giorno — Partecipazione alla fede di Maria</span><span class="p">87</span></a></li><li><a href="../assets/pdf/Mese-di-Preparazione.pdf#page=90" data-pagina="90"><span class="t">Ventiduesimo giorno — Maturità cristiana e fiducia</span><span class="p">90</span></a></li><li><a href="../assets/pdf/Mese-di-Preparazione.pdf#page=93" data-pagina="93"><span class="t">Ventitreesimo giorno — Comunicazione dell&#x27;anima e spirito di Maria</span><span class="p">93</span></a></li><li><a href="../assets/pdf/Mese-di-Preparazione.pdf#page=98" data-pagina="98"><span class="t">Ventiquattresimo giorno — Trasformazione in Maria</span><span class="p">98</span></a></li><li><a href="../assets/pdf/Mese-di-Preparazione.pdf#page=103" data-pagina="103"><span class="t">Venticinquesimo giorno — La maggior gloria di Gesù Cristo</span><span class="p">103</span></a></li><li><a href="../assets/pdf/Mese-di-Preparazione.pdf#page=107" data-pagina="107"><span class="t">Ventiseiesimo giorno — Attitudini interiori: tutto per mezzo di Maria</span><span class="p">107</span></a></li><li><a href="../assets/pdf/Mese-di-Preparazione.pdf#page=111" data-pagina="111"><span class="t">Ventisettesimo giorno — Tutto con Maria, tutto in Maria</span><span class="p">111</span></a></li><li><a href="../assets/pdf/Mese-di-Preparazione.pdf#page=116" data-pagina="116"><span class="t">Ventottesimo giorno — Tutto per Maria</span><span class="p">116</span></a></li><li><a href="../assets/pdf/Mese-di-Preparazione.pdf#page=120" data-pagina="120"><span class="t">Ventinovesimo giorno — Impegni esterni della consacrazione</span><span class="p">120</span></a></li><li><a href="../assets/pdf/Mese-di-Preparazione.pdf#page=124" data-pagina="124"><span class="t">Trentesimo giorno — Espressioni e impegni della consacrazione</span><span class="p">124</span></a></li></ul>
+    </div><div class="idx-gruppo">
+      <h3>Formule e preghiere</h3>
+      <p class="nota">Atto di consacrazione, esame di coscienza, litanie</p>
+      <ul class="idx"><li><a href="../assets/pdf/Mese-di-Preparazione.pdf#page=129" data-pagina="129"><span class="t">Formula di consacrazione a Maria Santissima</span><span class="p">129</span></a></li><li><a href="../assets/pdf/Mese-di-Preparazione.pdf#page=131" data-pagina="131"><span class="t">Esame di coscienza dello schiavo d&#x27;amore</span><span class="p">131</span></a></li><li><a href="../assets/pdf/Mese-di-Preparazione.pdf#page=141" data-pagina="141"><span class="t">Litanie dell&#x27;umiltà</span><span class="p">141</span></a></li><li><a href="../assets/pdf/Mese-di-Preparazione.pdf#page=142" data-pagina="142"><span class="t">Litanie allo Spirito Santo</span><span class="p">142</span></a></li><li><a href="../assets/pdf/Mese-di-Preparazione.pdf#page=144" data-pagina="144"><span class="t">Litanie al Verbo Incarnato (italiano)</span><span class="p">144</span></a></li><li><a href="../assets/pdf/Mese-di-Preparazione.pdf#page=146" data-pagina="146"><span class="t">Litanie al Verbo Incarnato (latino)</span><span class="p">146</span></a></li><li><a href="../assets/pdf/Mese-di-Preparazione.pdf#page=148" data-pagina="148"><span class="t">Ave Stella del Mare</span><span class="p">148</span></a></li><li><a href="../assets/pdf/Mese-di-Preparazione.pdf#page=149" data-pagina="149"><span class="t">Laus Deo, Virginiquae Matri</span><span class="p">149</span></a></li></ul>
+    </div>
+    <p class="note" style="max-width:720px">Il PDF è quello dell'app: 150 pagine, 14.0 MB.
+    L'indice è ricavato dai segnalibri del file: i numeri sono le pagine del PDF, quelle che il
+    lettore mostra nel suo angolo (a stampa sono più basse, perché il libro conta dal
+    frontespizio).</p>
+  </div>
+</div>
+
+</main>
+<footer class="site"><div class="wrap">
+  <div class="cols">
+    <div>
+      <p class="script">Rege O Maria</p>
+      <p>La consacrazione a Gesù per Maria<br>secondo San Luigi Maria Grignion de Montfort.</p>
+    </div>
+    <div><h4>Il percorso</h4>
+      <a href="../percorso/">Le 33 lezioni</a>
+      <a href="../percorso/#t1">Conoscere il mondo</a>
+      <a href="../percorso/#t2">Conoscere se stessi</a>
+      <a href="../percorso/#t3">Conoscere Maria SS</a>
+      <a href="../percorso/#t4">Conoscere Gesù Cristo</a>
+    </div>
+    <div><h4>Risorse</h4>
+      <a href="../libro/">Il libro (150 pagine)</a>
+      <a href="../preghiere/">Preghiere</a>
+      <a href="../materiali/">Materiali e PDF</a>
+      <a href="../app/">App per Android e iOS</a>
+      <a href="../en/">English</a>
+      <a href="../es/">Español</a>
+      <a href="../fr/">Français</a>
+      <a href="../pt/">Português</a>
+    </div>
+    <div><h4>Contatti</h4>
+      <a href="../contatti/">Scrivere a un sacerdote</a>
+      <a href="mailto:consacrazione@regeomaria.net">consacrazione@regeomaria.net</a>
+      <a href="https://whatsapp.com/channel/0029VaDKP5qAInPfXeJ4OX3v" rel="noopener">Canale WhatsApp</a>
+      <a href="https://t.me/RegeOMaria" rel="noopener">Canale Telegram</a>
+    </div>
+  </div>
+  <div class="fine">
+    <span>Bozza locale del nuovo sito — non pubblicata.</span>
+    <span>Contenuti: Istituto del Verbo Incarnato · Immagini: dipinti di scuola italiana, XIV–XV sec.</span>
+  </div>
+</div></footer>
+</body>
+</html>

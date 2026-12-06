@@ -1,0 +1,171 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Un aiuto per la tua consacrazione — Rege O Maria</title>
+<meta name="description" content="Hai una domanda o un dubbio? Scrivi a un sacerdote della Famiglia Religiosa del Verbo Incarnato: ti rispondiamo per il percorso di preparazione alla consacrazione.">
+<link rel="canonical" href="https://regeomaria.net/contatti/">
+<link rel="alternate" hreflang="it" href="https://regeomaria.net/contatti/">
+<link rel="alternate" hreflang="en" href="https://regeomaria.net/en/contatti/">
+<link rel="alternate" hreflang="es" href="https://regeomaria.net/es/contatti/">
+<link rel="alternate" hreflang="fr" href="https://regeomaria.net/fr/contatti/">
+<link rel="alternate" hreflang="pt" href="https://regeomaria.net/pt/contatti/">
+<link rel="alternate" hreflang="x-default" href="https://regeomaria.net/contatti/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Un aiuto per la tua consacrazione — Rege O Maria">
+<meta property="og:description" content="Hai una domanda o un dubbio? Scrivi a un sacerdote della Famiglia Religiosa del Verbo Incarnato: ti rispondiamo per il percorso di preparazione alla consacrazione.">
+<meta property="og:image" content="https://regeomaria.net/assets/img/logo-app.png">
+<link rel="icon" href="../assets/img/logo-app.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Parisienne&family=Inter:wght@400;600;700;800&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/style.css">
+<script src="../assets/app.js" defer></script>
+
+<style>
+.form-grid{display:grid;grid-template-columns:1.25fr .75fr;gap:44px;align-items:start;padding:44px 0 70px}
+.campo{margin:0 0 18px}
+.campo label{display:block;font-size:12px;letter-spacing:.1em;text-transform:uppercase;
+  color:#6b7683;margin-bottom:7px}
+.campo input,.campo textarea{width:100%;font:inherit;font-size:15.5px;padding:12px 14px;
+  border:1px solid #ddd4c2;border-radius:7px;background:#fffdf8;color:var(--ink);
+  transition:border-color .15s,box-shadow .15s}
+.campo input:focus,.campo textarea:focus{outline:0;border-color:var(--gold);
+  box-shadow:0 0 0 3px rgba(180,146,63,.14)}
+.campo textarea{min-height:170px;resize:vertical;line-height:1.55}
+.form-nota{font-size:13px;line-height:1.6;color:var(--ink-lt);margin:14px 0 0;max-width:44em}
+.form-fb{font-size:13px;color:var(--gold-dk,#9a7b31);margin:10px 0 0;min-height:1.2em}
+.form-fb a{color:var(--navy)}
+.altri{border:1px solid #e3dbcb;border-radius:9px;background:#fff;padding:24px}
+.altri h3{font-family:var(--serif);font-size:19px;margin:0 0 14px;color:var(--navy)}
+.altri a{display:flex;align-items:center;gap:10px;padding:11px 0;border-bottom:1px solid #f0e9db;
+  text-decoration:none;color:var(--ink);font-size:15px}
+.altri a:last-of-type{border-bottom:0}
+.altri a:hover{color:var(--navy)}
+.altri a svg{flex:0 0 auto;width:17px;height:17px;opacity:.75}
+.altri p{font-size:13px;line-height:1.6;color:var(--ink-lt);margin:16px 0 0}
+.copia{background:none;border:0;font:inherit;font-size:12.5px;color:var(--gold-dk,#9a7b31);
+  cursor:pointer;padding:0;margin-top:10px;text-decoration:underline}
+.banda{background:var(--navy);color:#EDE3D0;border-radius:10px;padding:26px 30px;margin:0 0 70px;
+  display:flex;flex-wrap:wrap;gap:18px;align-items:center;justify-content:space-between}
+.banda p{margin:0;font-family:var(--serif);font-size:21px}
+.banda a{background:var(--gold);color:#20180a;text-decoration:none;padding:12px 20px;
+  border-radius:999px;font-size:13.5px;font-weight:600;letter-spacing:.04em}
+@media(max-width:860px){.form-grid{grid-template-columns:1fr;gap:28px}}
+</style>
+
+<script>
+document.addEventListener('DOMContentLoaded',function(){
+  var f=document.getElementById('form-contatto');
+  var fb=document.getElementById('form-fb');
+  var ind='consacrazione@regeomaria.net';
+  if(f) f.addEventListener('submit',function(e){
+    e.preventDefault();
+    var n=document.getElementById('c-nome').value.trim();
+    var m=document.getElementById('c-email').value.trim();
+    var t=document.getElementById('c-msg').value.trim();
+    if(!t){fb.textContent='';document.getElementById('c-msg').focus();return;}
+    var corpo=(n?'Nome: '+n+'\n':'')+(m?'Email: '+m+'\n':'')+'\n'+t;
+    var url='mailto:'+ind+'?subject='+encodeURIComponent(f.dataset.soggetto)
+          +'&body='+encodeURIComponent(corpo);
+    f.dataset.ultimo=url;
+    window.location.href=url;
+    fb.innerHTML=(f.dataset.fb||'')+' ';
+    var a=document.createElement('a'); a.href='mailto:'+ind; a.textContent=ind; fb.appendChild(a);
+  });
+  var c=document.getElementById('copia-mail');
+  if(c) c.addEventListener('click',function(){
+    navigator.clipboard.writeText(ind).then(function(){c.textContent=c.dataset.ok;});
+  });
+});
+</script>
+
+</head>
+<body>
+<a class="skip" href="#main">Vai al contenuto</a>
+<header class="site"><div class="wrap hdr">
+  <a class="brand" href="../index.html">
+    <img src="../assets/img/logo-app.png" alt="Rege O Maria" width="34" height="34">
+    <span class="script">Rege O Maria</span>
+  </a>
+  <nav class="main" aria-label="Principale"><a href="../percorso/">Percorso</a><a href="../libro/">Libro</a><a href="../preghiere/">Preghiere</a><a href="../materiali/">Materiali</a><a href="../app/">App</a><a href="../contatti/" aria-current="page">Contatti</a></nav>
+  <div class="lang"><span class="on">IT</span><a href="../en/" title="English">EN</a><a href="../es/" title="Español">ES</a><a href="../fr/" title="Français">FR</a><a href="../pt/" title="Português">PT</a></div>
+</div></header>
+<main id="main">
+
+<div class="wrap">
+  <div style="padding-top:52px">
+    <p class="eyebrow">Contatti</p>
+    <h1 class="sec">Un aiuto per la tua consacrazione</h1>
+    <p class="lead" style="margin-bottom:0">Hai una domanda o un dubbio? Scrivi a un sacerdote della Famiglia Religiosa del Verbo Incarnato: ti rispondiamo per il percorso di preparazione alla consacrazione.</p>
+  </div>
+  <div class="form-grid">
+    <form id="form-contatto" data-soggetto="Contatto dal sito Rege O Maria"
+          data-fb="Non si è aperto niente? Copia l&#x27;indirizzo e scrivi da lì." novalidate>
+      <div class="campo">
+        <label for="c-nome">Il tuo nome</label>
+        <input id="c-nome" name="nome" type="text" autocomplete="name" placeholder="Nome e cognome">
+      </div>
+      <div class="campo">
+        <label for="c-email">La tua email (per la risposta)</label>
+        <input id="c-email" name="email" type="email" autocomplete="email" placeholder="nome@esempio.it">
+      </div>
+      <div class="campo">
+        <label for="c-msg">Messaggio</label>
+        <textarea id="c-msg" name="messaggio" required placeholder="Scrivi qui la tua domanda…"></textarea>
+      </div>
+      <button class="btn" type="submit">Invia il messaggio</button>
+      <p class="form-fb" id="form-fb" aria-live="polite"></p>
+      <p class="form-nota">Si apre il tuo programma di posta con il messaggio già scritto: controlla e premi Invia. Nessun dato passa da questo sito, non c&#x27;è nessun modulo da compilare due volte.
+        <button class="copia" type="button" id="copia-mail" data-ok="Copiato ✓">Copia l&#x27;indirizzo</button>
+      </p>
+    </form>
+    <aside class="altri">
+      <h3>Altri modi</h3>
+      <a href="mailto:consacrazione@regeomaria.net"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="2.5" y="4.5" width="19" height="15" rx="2"/><path d="m3 6 9 7 9-7"/></svg><span>consacrazione@regeomaria.net</span></a>
+      <a href="https://whatsapp.com/channel/0029VaDKP5qAInPfXeJ4OX3v" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.5 15.2L2 22l4.9-1.4A10 10 0 1 0 12 2Zm5.3 14.1c-.2.6-1.2 1.2-1.7 1.2-.5.1-1 .1-1.7-.1-.4-.1-.9-.3-1.5-.6-2.7-1.2-4.4-3.9-4.6-4.1-.1-.2-1-1.3-1-2.5 0-1.2.6-1.8.8-2 .2-.2.5-.3.6-.3h.5c.2 0 .4 0 .5.4l.7 1.7c.1.2 0 .4-.1.5l-.4.5c-.1.1-.2.3-.1.5.2.3.7 1.2 1.6 1.9 1.1.9 1.8 1.1 2.1 1.2.2.1.3.1.5-.1l.7-.8c.2-.2.3-.2.5-.1l1.7.8c.2.1.4.2.4.3.1.2.1.9-.1 1.5Z"/></svg><span>Canale WhatsApp</span></a>
+      <a href="https://t.me/RegeOMaria" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M21.9 4.3 18.7 19c-.2 1-.9 1.3-1.7.8l-4.7-3.5-2.3 2.2c-.3.3-.5.5-1 .5l.3-4.9 8.9-8c.4-.3-.1-.5-.6-.2L6.7 12.4 1.9 11c-1-.3-1-1 .2-1.5l18.6-7.2c.9-.3 1.6.2 1.2 2Z"/></svg><span>Canale Telegram</span></a>
+      <p>Di solito rispondiamo entro uno o due giorni. Per le questioni tecniche dell&#x27;app indica il modello del telefono.</p>
+    </aside>
+  </div>
+</div>
+
+</main>
+<footer class="site"><div class="wrap">
+  <div class="cols">
+    <div>
+      <p class="script">Rege O Maria</p>
+      <p>La consacrazione a Gesù per Maria<br>secondo San Luigi Maria Grignion de Montfort.</p>
+    </div>
+    <div><h4>Il percorso</h4>
+      <a href="../percorso/">Le 33 lezioni</a>
+      <a href="../percorso/#t1">Conoscere il mondo</a>
+      <a href="../percorso/#t2">Conoscere se stessi</a>
+      <a href="../percorso/#t3">Conoscere Maria SS</a>
+      <a href="../percorso/#t4">Conoscere Gesù Cristo</a>
+    </div>
+    <div><h4>Risorse</h4>
+      <a href="../libro/">Il libro (150 pagine)</a>
+      <a href="../preghiere/">Preghiere</a>
+      <a href="../materiali/">Materiali e PDF</a>
+      <a href="../app/">App per Android e iOS</a>
+      <a href="../en/">English</a>
+      <a href="../es/">Español</a>
+      <a href="../fr/">Français</a>
+      <a href="../pt/">Português</a>
+    </div>
+    <div><h4>Contatti</h4>
+      <a href="../contatti/">Scrivere a un sacerdote</a>
+      <a href="mailto:consacrazione@regeomaria.net">consacrazione@regeomaria.net</a>
+      <a href="https://whatsapp.com/channel/0029VaDKP5qAInPfXeJ4OX3v" rel="noopener">Canale WhatsApp</a>
+      <a href="https://t.me/RegeOMaria" rel="noopener">Canale Telegram</a>
+    </div>
+  </div>
+  <div class="fine">
+    <span>Bozza locale del nuovo sito — non pubblicata.</span>
+    <span>Contenuti: Istituto del Verbo Incarnato · Immagini: dipinti di scuola italiana, XIV–XV sec.</span>
+  </div>
+</div></footer>
+</body>
+</html>

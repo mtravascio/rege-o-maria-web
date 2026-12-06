@@ -1,0 +1,8 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://regeomaria.net/sitemap.xml
+Sitemap: https://regeomaria.net/sitemap-en.xml
+Sitemap: https://regeomaria.net/sitemap-es.xml
+Sitemap: https://regeomaria.net/sitemap-fr.xml
+Sitemap: https://regeomaria.net/sitemap-pt.xml
