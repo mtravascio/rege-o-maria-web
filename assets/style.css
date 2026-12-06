@@ -290,6 +290,8 @@ p.lead{font-size:17px;color:var(--ink-lt);max-width:62ch;margin:0 0 34px}
   color:#fff;display:flex;flex-direction:column;line-height:1.15}
 .store small{font-size:10px;letter-spacing:.12em;text-transform:uppercase;color:#9FB0BE}
 .store b{font-size:15px}
+.store.web{background:#12212f;border-color:rgba(212,168,83,.55)}
+.store.web small{color:#E8C878}
 .qr{background:#fff;padding:10px;border-radius:10px;width:max-content}
 
 /* ---------- footer ---------- */
